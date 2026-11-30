@@ -1,0 +1,7 @@
+*.ipk
+*.apk
+__pycache__/
+*.pyc
+.env
+credentials/
+portal-logs/
